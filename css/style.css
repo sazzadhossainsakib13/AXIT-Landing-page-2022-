@@ -1,0 +1,841 @@
+/* Google fonts */
+@import url('https://fonts.googleapis.com/css2?family=Raleway:wght@100;200;300;400;500;600;700;800;900&display=swap');
+@import url('../font/MyriadProBoldSemiExtended.ttf, MyriadPro-Bold.otf, MyriadProBoldSemiExtended.ttf');
+/*==================================================
+                Global Css
+ =================================================== */
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+::selection {
+    color: #333;
+    background: #ff6c00;
+}
+body{
+    font-family: MyriadPro,sans-serif;
+}
+h1{
+    font-size: 36px;
+    font-family:'Raleway', sans-serif;
+}
+h3{
+    font-size: 20px;
+    color: #000000;
+}
+a{
+    text-decoration: none;
+}
+ul li{
+    list-style: none;
+    padding: 0px;
+}
+ /*==================================================
+                Header Css
+ =================================================== */
+.header{
+    background: #000000;
+}
+.header .logo{
+    width: 80px;
+}
+.navbar ul li a{
+    color: #848484;
+    transition: all 0.3s ease-in-out;
+}
+.nav-link{
+    padding: 10px 30px;
+    font-size: 18px;
+    margin:10px 11px 10px;
+}
+.navbar-nav .active{
+    color: #ff8b38 !important;
+}
+.nav-link:hover{
+    color: #ff8b38;
+    transition: all 0.3s ease-in-out;
+}
+.nav-link:focus, .nav-link:hover {
+    color: #ff8b38 !important;
+}
+ /*==================================================
+                Banner section Css
+ =================================================== */
+.banner-section{
+    background: url(../images/bg-img-1.png) no-repeat center top;
+    background-size: cover;
+    padding: 100px 0px 40px;
+}
+.banner-area-1 .logo{
+    width: 120px;
+}
+.banner-area-1 h1{
+    color: #fff;
+    margin: 33px 0px;
+    line-height: 56px;
+    font-weight: 500;
+    letter-spacing: 1px;
+}
+.heading-separetor{
+    width: 78px;
+    height: 2px;
+    background: #FFF;
+    margin: 20px 0px 30px 0px;
+}
+.banner-area-1 p{
+    color: #fff;
+    font-size: 16px;
+    font-family: 'Raleway';
+    font-weight: 200;
+}
+.banner-area-1  a{    
+    display: block;
+    width: 179px;
+    padding: 10px 45px;
+    border: 1px solid #fff;
+    color: #fff;
+    margin: 50px 0px;
+    transition: all 0.3s ease-in-out;
+}
+.banner-area-1  a:hover{
+    border: 1px solid #ff8b38;
+    background: #ff8b38;
+    transition: all 0.3s ease-in-out;
+
+}
+.banner-area-2{
+    background: #fff;
+    width: 400px;
+}
+.banner-form-header{
+    background-color: #f5f5f5;
+}
+.banner-area-2 h3{
+    font-size: 22px;
+    font-weight: 700;
+    text-align: center;
+    padding: 25px 0px;
+    
+}
+.banner-area-2 h3 span{
+    color: #ff8b38;
+}
+.banner-form-body{
+    padding: 0px 30px;
+}
+.banner-form-body .form-control{
+    border: none;
+    border-bottom: 1px solid #d6d6d6;
+    width: 331px;
+    height: 62px;
+    margin: 0px auto;
+    border-radius: 0;
+}
+.banner-form-body .form-control[placeholder]{
+    font-size: 17px;
+    letter-spacing: 1px;
+    color: #bdbdbd;
+    font-weight: 400;
+}
+.form-control:focus{
+    box-shadow: none;
+}
+.banner-form-btn {
+    width: 401px;
+    border: none;
+    background: #ff9b51;
+    padding: 25px;
+    color: #fff;
+    font-size: 20px;    
+    margin-top: 25px;
+}
+/*==================================================
+                social icons section Css
+ =================================================== */
+.social-media{
+
+}
+.social-text{
+    padding: 25px 0px;
+}
+.social-text h3{    
+    font-weight: 800;
+    color: #333;
+    margin-bottom: 20px;
+}
+.social-text p{
+    color: #86878b;
+    font-size: 14px;
+    line-height: 30px;
+}
+.social-icons{
+
+}
+.social-icons ul{
+
+}
+.social-icons ui li{
+    
+}
+.social-icons ul li a{
+    float: left;
+}
+.social-icons ul li a .fa-brands{    
+    color: #ccc;
+    font-size: 48px;
+    padding: 37px 25px;
+    transition: all 0.3s ease-in-out;
+}
+.social-icons ul li a .fa-solid{    
+    color: #ccc;
+    font-size: 48px;
+    padding: 37px 25px;
+    transform: rotate(45deg);
+    transition: all 0.3s ease-in-out;
+}
+.social-icons ul li a .fa-solid:hover,
+.social-icons ul li a .fa-brands:hover
+{
+    color: #ff8b38;
+
+    transition: all 0.3s ease-in-out;
+}
+/*==================================================
+                tab  section Css
+ =================================================== */
+.tab-section{
+    padding: 60px 0px;
+    background: #f5f5f5;
+    height: 500px;
+    overflow: hidden;
+}
+
+.tab-list ul{
+    padding: 0;
+}
+.tab-list ul li{
+}
+
+.tab-list ul li a{
+    display: block;
+    margin: 0px 36px;
+    padding: 51px 53px;
+    letter-spacing: 1px;
+    color: #fff;
+    background: #333;
+    border: 1px solid #fff;
+}
+.tab-list .active:focus{
+    
+    display: block;
+    letter-spacing: 1px;
+    color: #fff;
+    background: #ff8b38;
+
+}
+.t-2 h3{
+    margin-top: 300px;
+}
+.tab-contant h3{
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+.tab-contant p{
+    margin: 30px 0px;
+    line-height: 33px;
+    color: #86878b;
+    font-size: 14px;
+}
+.tab-btn{
+    color: #fff !important;
+    background: #ff8b38;
+    padding: 15px 40px;
+    border-radius: 5px;
+}
+.tab-btn:hover{    
+    background: #333;
+    transition: all 0.3s ease-in-out;
+}
+.tab-img img{
+    margin: 80px 74px;
+}
+/*==================================================
+                sub-list-section Css
+ =================================================== */
+.sub-list-section{
+    padding: 100px 0px;
+ }
+ .sub-img img{
+    margin-top: 30px;
+    box-shadow: 0px 30px 30px #333;
+}
+.sub-list-section h3{
+    font-weight: 600;
+}
+.sub-list-section p{
+
+}
+.sub-list-section i{
+    font-weight: 600;
+    letter-spacing: 0px;
+    margin: 0px 0px 20px;
+}
+.sub-list-section .heading-separetor{
+    background: #ff8b38;
+    height: 3px;
+    width: 75px;
+}
+.sub-list-1  i{
+    color: #ff8b38;
+    padding: 12px;
+    border: 1px solid #ff8b38;
+    border-radius: 50%;
+}
+.sub-list-1 h4{
+    display: inline;
+    font-size: 18px;
+    font-weight: 600;
+    margin-left: 20px;
+}
+.sub-list-1 p{
+    color: #a4a5a8;
+    font-size: 14px;
+    line-height: 27px;
+}
+/*==================================================
+                sub-list-section Css
+ =================================================== */
+.standard-section{
+    padding: 100px 0px;
+    background: #f5f5f5;
+ }
+.standard-img img{
+    margin-top: 30px;
+    box-shadow: 0px 30px 30px #333;
+}
+.standard-section h3{
+    font-weight: 600;
+}
+
+.standard-section .heading-separetor{
+    background: #ff8b38;
+    height: 3px;
+    margin-bottom: 47px;
+    width: 88px;
+}
+.standard-section p{
+    color: #a4a5a8;
+    font-size: 14px;
+}
+/*==================================================
+                aowsome section Css
+ =================================================== */
+.aowsome-section{
+    padding: 100px 0px;
+}
+.aowsome-area{
+    margin-bottom: 40px;
+}
+.aowsome-area h1{
+    text-align: center;
+}
+.aowsome-area  .heading-separetor{
+    background: #ff8b38;
+    height: 3px;
+    margin-bottom: 47px;
+    width: 88px;
+    margin: 40px auto;
+}
+.aowsome-area p{
+    text-align: center;
+    font-size: 14px;
+    color: #a4a5a8;
+}
+.aowsome-items{
+    text-align: center;
+}
+.aowsome-items i{
+    font-size: 32px;
+    padding: 15px 19px;
+    border: 1px solid #ff8b38;
+    border-radius: 50%;
+    color: #ff8b38;
+    margin-bottom: 20px;
+}
+.aowsome-items h3{
+    font-weight: 600;
+    margin: 0px 0px 20px;
+}
+.aowsome-items p{
+    color: #a4a5a8;
+    font-size: 14px;    
+    line-height: 25px;
+}
+/*==================================================
+                pricing section Css
+ =================================================== */
+.pricing-table{
+    padding: 100px;
+    background: #f5f5f5;
+}
+.pricing-area{
+    margin-bottom: 40px;
+}
+.pricing-area h1{
+    text-align: center;
+}
+.pricing-area  .heading-separetor{
+    background: #ff8b38;
+    height: 3px;
+    width: 88px;
+    margin: 30px auto;
+}
+.pricing-area p{
+    text-align: center;
+    font-size: 14px;
+    color: #a4a5a8;
+}
+.pricing-box{
+    text-align: center;
+    color: #fff;
+    margin: 90px 0px 0px;
+}
+.pricing-box h3{
+    background-color: #333;
+    margin: 0;
+    padding: 30px 0px;
+    font-size: 21px;
+    color: #fff;
+    font-weight: 600;
+    margin-bottom: 2px;
+}
+.price{
+    background-color: #333;
+    padding: 30px 0px 0px;
+}
+.price p{
+    text-align: center;
+    font-size: 14px;
+    color: #a4a5a8;
+    text-transform: capitalize;
+    letter-spacing: 1px;
+    font-weight: 600;
+    padding: 20px 0px 10px;
+    margin: 0;
+}
+.price span{
+    font-size: 53px;
+    font-weight: 900;
+}
+.price span:first-child{
+    font-size: 28px;
+    font-weight: 600;
+}
+
+.box-separetor{
+    height: 4px;
+    width: 100%;
+    background: #ff8b38;
+}
+.box-list{
+    color: #a4a5a8;
+    background: #fff;
+}
+.box-list ul{
+ padding: 0;
+}
+.box-list ul li{
+    padding: 8px 0px;
+    text-transform: uppercase;
+    border-bottom: 2px solid #f5f5f5;
+}
+.box-separetor-2{
+    
+    width: 100%;
+    background: #ff8b38;
+}
+.box-up{
+    transform: translateY(-30px);
+}
+.box-separetor-2 h4{
+    font-size: 14px;
+    padding: 9px 0px;
+}
+/*==================================================
+                testimonial section Css
+ =================================================== */
+.testemonial-section{
+    padding: 100px 0px;
+}
+.testemonial-area{
+    margin-bottom: 40px;
+}
+.testemonial-area h1{
+    text-align: center;
+}
+.testemonial-area  .heading-separetor{
+    background: #ff8b38;
+    height: 3px;
+    width: 88px;
+    margin: 30px auto;
+}
+.testemonial-area p{
+    text-align: center;
+    font-size: 14px;
+    color: #a4a5a8;
+}
+.testimonial-area{
+
+}
+.testimonial-area p{
+    font-size: 14px;
+    color: #a2a3a6;
+}
+.t-area{
+    position: relative;
+    width: 272px;
+    text-align: initial;
+    background: #f5f5f5;
+    padding: 30px 13px 10px;
+    border-radius: 10px;
+}
+.t-design{
+    position: absolute;
+    width: 20px;
+    height: 43px;
+    bottom: -16px;
+    left: 43px;
+    background: #f5f5f5;
+    transform: rotate(45deg);
+}
+.t-img-area{
+    margin: 15px 0px 10px 20px;
+}
+.t-img-area img{
+    width: 50px !important;
+    display: inline !important;
+}
+.t-img-area ul{
+    padding: 0;
+    display: inline-block;
+    transform: translateY(10px);
+}
+.t-img-area ul li{
+    
+    margin: 0px 0px 0px 20px;
+    font-weight: 600;
+}
+.t-img-area ul li:last-child{
+    font-weight: 400;
+
+    color: #a4a5a8;
+    font-size: 14px;
+
+
+}
+/*==================================================
+                Style section Css
+ =================================================== */
+
+.style-section{
+    padding: 80px 0px 50px;
+    background: url(../images/bg-img-2.png) no-repeat center top;
+    background-size: cover;
+}
+.style-area{
+    margin-bottom: 40px;
+}
+.style-area h1{
+    text-align: center;
+    color: #fff;
+}
+.style-area  .heading-separetor{
+    background: #fff;
+    height: 3px;
+    width: 88px;
+    margin: 30px auto;
+}
+.style-area p{
+    text-align: center;
+    font-size: 14px;
+    color: #fff;
+}
+.style-area a{
+    display: block;
+    margin: 18px auto;
+    color: #ffff;
+    padding: 9px 40px;
+    border: 1px solid #fff;
+    width: 152px;
+    transition: all 0.3s ease-in-out;
+}
+.style-area a:hover{
+    background: #ff8b38;
+    border: 1px solid #ff8b38;
+}
+/*==================================================
+                Style section Css
+ =================================================== */
+ .contact-section{
+    padding: 100px 0px;
+}
+.contact-area{
+    margin-bottom: 40px;
+}
+.contact-area h1{
+    text-align: center;
+}
+.contact-area  .heading-separetor{
+    background: #ff8b38;
+    height: 3px;
+    width: 88px;
+    margin: 30px auto;
+}
+.contact-area p{
+    text-align: center;
+    font-size: 14px;
+    color: #a4a5a8;
+}
+.contact-form{
+    
+}
+.contact-section input{
+    border: none;
+    background: #fff;
+    border-bottom: 1px solid #d6d6d6;
+    width: 94%;
+    height: 61px;
+}
+.contact-section input:focus{
+    outline: none;
+    box-shadow: none;
+}
+.contact-section input[placeholder]{
+    color: #d6d6d6;
+    font-weight: 100;
+}
+.c-msg{
+    position: relative;
+}
+.contact-section textarea{
+    border: none;
+    background: #fff;
+    border-bottom: 1px solid #d6d6d6;
+    width: 100%;
+    height: 86%;
+}
+.contact-section textarea:focus{
+    outline: none;
+    box-shadow: none;
+}
+.contact-section a{    
+    display: block;
+    margin: 0px auto;
+    text-align: center;
+    width: 225px;
+    border: 1px solid #ff9b51;
+    background: #ff9b51;
+    padding: 11px;
+    color: #fff;
+    border-radius: 2px;
+}
+/*==================================================
+                Footer section Css
+ =================================================== */
+.footer{
+    padding: 40px 0px;
+    background: #000000;
+}
+.footer ul{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.footer ul li a{
+    color: #cccccc;
+    font-size: 20px;
+    transition: all 0.3s ease-in-out;
+}
+.footer p{
+    text-align: center;
+    color: #808080;
+    letter-spacing: 3px;
+    transition: all 0.3s ease-in-out;
+}
+.footer ul li a:hover,
+.footer p:hover{
+    color: #ff8b38;
+    transition: all 0.3s ease-in-out;
+}
+
+
+
+ /* note book */
+ @media (min-width: 992px) and (max-width: 1200px) { 
+   
+}
+
+
+
+
+
+
+ /* responsive tab */
+ @media (min-width: 576px) and (max-width: 992px) { 
+    
+}
+
+
+ /* mobile */
+@media (min-width: 320px) and (max-width: 576px) { 
+    h1{font-size: 20px;}
+    h3{font-size: 18px;}
+    .banner-area-1 .logo{width: 80px;}
+    .navbar-toggler-icon{}
+
+    .header {
+        background: #333;
+    }
+
+
+    .banner-area-1 h1 {
+        color: #fff;
+        margin: 14px 0px;
+        line-height: 35px;
+        font-weight: 500;
+        letter-spacing: 1px;
+    }
+    .banner-section{
+        padding: 50px 0px;
+    }
+    .banner-area-1 p {
+        color: #fff;
+        font-size: 12px;
+        font-family: 'Raleway';
+        line-height: 21px;
+        font-weight: 200;
+    }
+    .banner-area-1 a {
+        display: block;
+        width: 159px;
+        padding: 10px 45px;
+        border: 1px solid #fff;
+        color: #fff;
+        margin: 20px 0px 40px;
+    }
+    .banner-form-body .form-control{
+        width: 200px;
+    }
+    .banner-area-2 {
+        background: #fff;
+        width: 280px;
+    }
+    .banner-form-btn {
+        width: 280px;
+    }
+    .banner-area-2 h3 {
+        font-size: 18px;
+    }
+    .banner-form-body .form-control[placeholder] {
+        font-size: 14px;
+    }
+    .banner-form-btn{font-size: 17px;}
+    .social-text{    text-align: center;}
+    .social-icons ul li a .fa-brands,.social-icons ul li a .fa-solid{    font-size: 18px;}
+    .tab-list ul li a{padding: 20px 75px;}
+    .tab-section {
+        padding: 25px 0px;
+        background: #f5f5f5;
+        height: 940px;
+        overflow: hidden;
+    }
+    .tab-img img {
+        margin: 53px 0px;
+        width: 280px;
+    }
+    .sub-list-section {
+        padding: 20px 0px;
+    }
+    .sub-img img {
+        margin: 10px 0px 30px;
+        box-shadow: 0px 30px 30px #333;
+        width: 280px;
+    }
+    .sub-list-1 p {
+        color: #a4a5a8;
+        font-size: 14px;
+        line-height: 24px;
+    }
+    .standard-section .heading-separetor {        
+        margin-bottom: 24px;     }
+    .standard-img img{
+        margin: 53px 0px;
+        width: 280px;
+    }
+    .standard-section {
+        padding: 30px 0px;
+        background: #f5f5f5;
+    }
+    .aowsome-section {
+        padding: 30px 0px;
+    }
+    .aowsome-area .heading-separetor{    margin: 10px auto;}
+    .aowsome-items i { font-size: 20px;}
+    .aowsome-items p {
+        color: #a4a5a8;
+        font-size: 12px;
+        line-height: 21px;
+    }
+    .pricing-table {
+        padding: 30px 0px;}
+        .pricing-box h3{font-size: 16px;}
+        .price span {
+            font-size: 20px;
+            font-weight: 900;
+        }
+        .price span:first-child {
+            font-size: 14px;
+            font-weight: 600;
+        }
+        .price {
+            background-color: #333;
+            padding: 0px;
+        }
+        .price p{
+            font-size: 12px;
+        }
+
+        .box-list ul li{    font-size: 12px;
+        }
+        .box-separetor-2 h4 {
+            font-size: 12px;
+            padding: 6px 0px;
+        }
+        .testemonial-section {
+            padding: 20px 0px;
+        }
+        .testimonial-area {
+            margin-bottom: 20px;
+        }
+        .style-area p {    font-size: 12px;}
+        .style-area a {
+            display: block;
+            margin: 18px auto;
+            color: #ffff;
+            padding: 9px 30px;
+            border: 1px solid #fff;
+            width: 139px;
+        }
+        .contact-section {
+            padding: 30px 0px;
+        }
+        .contact-section input{height: 42px;}
+        .contact-section textarea{
+            height: 46%;
+        }
+        .contact-section a{margin: -75px auto;}
+        .footer ul li a{    font-size: 15px;}
+        
+        
+}
